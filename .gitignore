@@ -1,0 +1,17 @@
+/build*/
+/out/
+.vs/
+*.dll
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.MPQ
+*.m2
+*.skin
+*.blp
+*.anim
+*.backup_*
+patch_report.*
